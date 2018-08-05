@@ -7,7 +7,7 @@ Software
 * Ace Koumtakoun - Developer, University of McGill Electrical Engineering
 
 Artwork
-* Jack Xie, University of McGill Mechanical Engineering
+* Jack Xie - Lead Designer, University of McGill Mechanical Engineering
 
 Music
 * Kevin Wang, University of Waterloo Material Science
